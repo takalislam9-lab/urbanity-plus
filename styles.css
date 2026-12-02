@@ -301,3 +301,4 @@ h3{font-size:1.25rem;font-weight:700}
 .casa-video{margin:48px 0 0}
 .casa-video video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#111;box-shadow:0 20px 50px rgba(0,0,0,.35)}
 .casa-video figcaption{margin-top:12px;font-size:.95rem;opacity:.8;text-align:center}
+.casa-video{margin-top:0}

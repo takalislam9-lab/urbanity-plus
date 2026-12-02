@@ -1,7 +1,7 @@
 (() => {
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
-  const WA = '34644096351';
+  const WA = '34694282424';
 
   /* ---------- idiomas (el español sale del propio HTML) ---------- */
   const T = {

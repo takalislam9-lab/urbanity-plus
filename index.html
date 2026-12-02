@@ -94,61 +94,6 @@
       <p class="sec__lead" data-i18n="casa.lead">Así nace una casa con estructura metálica atornillada: del plano sobre el papel a la casa terminada.</p>
     </div>
 
-    <figure class="film" id="film">
-      <svg class="v" viewBox="0 0 800 450" role="img" aria-label="Animación: del plano a la casa terminada">
-        <defs>
-          <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0v25" fill="none" stroke="rgba(255,255,255,.08)"/></pattern>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc9ec"/><stop offset="1" stop-color="#e6f1f8"/></linearGradient>
-        </defs>
-        <rect width="800" height="450" fill="url(#sky)"/>
-        <g class="bp"><rect width="800" height="450" fill="#123250"/><rect width="800" height="450" fill="url(#grid)"/></g>
-        <!-- 4: parcela, jardín y piscina -->
-        <g class="life">
-          <rect y="360" width="800" height="90" fill="#6d9a55"/>
-          <rect x="560" y="380" width="190" height="42" rx="4" fill="#4fb3e0" stroke="#e9e6df" stroke-width="5"/>
-          <rect x="60" y="390" width="120" height="8" fill="#d8cfbd"/>
-          <circle cx="110" cy="270" r="48" fill="#4f7d3e"/><circle cx="140" cy="300" r="36" fill="#5d8c48"/><rect x="118" y="300" width="10" height="62" fill="#6b4f33"/>
-          <circle cx="700" cy="300" r="30" fill="#4f7d3e"/><rect x="696" y="320" width="8" height="42" fill="#6b4f33"/>
-        </g>
-        <!-- 3: cerramientos y tejado -->
-        <g class="wall">
-          <rect x="200" y="200" width="400" height="160" fill="#efece5"/>
-          <polygon points="180,203 400,110 620,203" fill="#2b3644"/>
-          <rect x="240" y="240" width="70" height="60" fill="#9cc7e6" stroke="#2b3644" stroke-width="4"/>
-          <rect x="490" y="240" width="70" height="60" fill="#9cc7e6" stroke="#2b3644" stroke-width="4"/>
-          <rect x="370" y="270" width="60" height="90" fill="#6b4f33"/>
-        </g>
-        <!-- 1: el plano -->
-        <g class="plan" fill="none" stroke="#9fd0f5" stroke-width="2.5" stroke-dasharray="8 6">
-          <path class="p" pathLength="1" d="M200 360V200h400v160z"/>
-          <path class="p" pathLength="1" d="M180 203 400 110l220 93"/>
-          <path class="p" pathLength="1" d="M240 240h70v60h-70zM490 240h70v60h-70zM370 360v-90h60v90"/>
-          <path class="p" pathLength="1" d="M200 385h400M200 378v14M600 378v14"/>
-        </g>
-        <text class="plan-t" x="400" y="410" text-anchor="middle" fill="#9fd0f5" font-family="Inter,sans-serif" font-size="14">100 m²</text>
-        <!-- 2: estructura atornillada -->
-        <g class="frame" fill="#4b5a6a">
-          <rect class="col" x="200" y="200" width="10" height="160" style="--d:0s"/>
-          <rect class="col" x="330" y="200" width="10" height="160" style="--d:.15s"/>
-          <rect class="col" x="460" y="200" width="10" height="160" style="--d:.3s"/>
-          <rect class="col" x="590" y="200" width="10" height="160" style="--d:.45s"/>
-          <rect class="beam" x="196" y="195" width="408" height="10" style="--d:.7s"/>
-          <path class="beam" d="M186 205 400 114l214 91-6 6-208-88-208 88z" style="--d:.9s"/>
-          <rect class="beam" x="396" y="118" width="8" height="80" style="--d:1s"/>
-        </g>
-        <g class="bolts" fill="#e0a52b">
-          <circle cx="205" cy="200" r="5"/><circle cx="335" cy="200" r="5"/><circle cx="465" cy="200" r="5"/><circle cx="595" cy="200" r="5"/>
-          <circle cx="205" cy="355" r="5"/><circle cx="335" cy="355" r="5"/><circle cx="465" cy="355" r="5"/><circle cx="595" cy="355" r="5"/>
-          <circle cx="400" cy="120" r="5"/>
-        </g>
-      </svg>
-      <ol class="film__steps">
-        <li data-n="1" data-i18n="vid.s1">Plano</li>
-        <li data-n="2" data-i18n="vid.s2">Estructura atornillada</li>
-        <li data-n="3" data-i18n="vid.s3">Cerramientos y tejado</li>
-        <li data-n="4" data-i18n="vid.s4">Lista para vivir</li>
-      </ol>
-    </figure>
 
     <figure class="casa-video">
       <video src="casa-100m2.mp4" poster="casa-100m2.jpg" controls muted playsinline preload="metadata" aria-label="Vídeo: construcción de una casa de 100 m² con estructura metálica atornillada"></video>

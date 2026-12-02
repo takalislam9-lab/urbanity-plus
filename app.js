@@ -203,7 +203,9 @@
   }
 
   /* ---------- del plano a la casa ---------- */
-  const film = $('#film'), v = $('.v', film), steps = $$('.film__steps li', film);
+  const film = $('#film');
+  if (film) {
+  const v = $('.v', film), steps = $$('.film__steps li', film);
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let stage = 0, timer = null;
   function show(n) {
@@ -227,6 +229,7 @@
       else if (!e.isIntersecting && timer) { clearTimeout(timer); timer = null; }
     }, { threshold: .35 }).observe(film);
   } else show(4);
+  }
 
   /* ---------- antes y después ---------- */
   const ba = $('#ba');

@@ -296,3 +296,8 @@ h3{font-size:1.25rem;font-weight:700}
   .wa span{display:none}
   .wa{padding:14px}
 }
+
+/* Vídeo del plano a la casa (02/12) */
+.casa-video{margin:48px 0 0}
+.casa-video video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#111;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.casa-video figcaption{margin-top:12px;font-size:.95rem;opacity:.8;text-align:center}

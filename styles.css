@@ -37,6 +37,10 @@ h3{font-size:1.25rem;font-weight:700}
 .logo b{font:800 1.05rem/1 var(--f-h);letter-spacing:.14em}
 .logo small{font:800 1.05rem/1 var(--f-h);letter-spacing:.14em;color:var(--gold);margin-left:.35em}
 .logo--light{color:#fff}
+.logo__img{height:40px;width:auto;display:block}
+.logo--plate{background:#fff;padding:10px 16px;border-radius:6px}
+.logo--plate .logo__img{height:46px}
+@media (max-width:600px){.hdr .logo__img{height:30px}}
 .nav{display:flex;align-items:center;gap:26px}
 .nav a{font-size:.92rem;text-decoration:none;color:var(--ink2)}
 .nav a:hover{color:var(--ink)}
